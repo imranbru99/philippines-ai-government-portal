@@ -1,0 +1,420 @@
+{
+  "name": "Philippines",
+  "slug": "philippines",
+  "iso2": "PH",
+  "accent": "#0038A8",
+  "capital": "Manila",
+  "officialName": "Republic of the Philippines",
+  "tagline": "Manila desks for the Marcos cabinet, PhilHealth and the 4Ps",
+  "population": "About 115 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Filipino",
+    "English"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names President Ferdinand Marcos Jr. and the executive departments",
+    "Uses PhilHealth, the Bureau of Internal Revenue and the 4Ps by their real names",
+    "Routes by region, province and city, from Manila and Cebu to Davao and Laoag"
+  ],
+  "priorityServices": [
+    "doh",
+    "deped",
+    "dof",
+    "dswd",
+    "dilg",
+    "da"
+  ],
+  "nationalFocus": "PhilHealth, BIR and 4Ps files, then the region, province and city that keep the local record.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province",
+      "City or municipality"
+    ],
+    "regions": [
+      {
+        "name": "National Capital Region",
+        "districts": [
+          {
+            "name": "Manila",
+            "areas": [
+              "Ermita",
+              "Sampaloc"
+            ]
+          },
+          {
+            "name": "Quezon City",
+            "areas": [
+              "Diliman",
+              "Cubao"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Visayas",
+        "districts": [
+          {
+            "name": "Cebu",
+            "areas": [
+              "Cebu City",
+              "Mandaue"
+            ]
+          },
+          {
+            "name": "Bohol",
+            "areas": [
+              "Tagbilaran",
+              "Dauis"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Davao",
+        "districts": [
+          {
+            "name": "Davao del Sur",
+            "areas": [
+              "Davao City",
+              "Digos"
+            ]
+          },
+          {
+            "name": "Davao del Norte",
+            "areas": [
+              "Tagum",
+              "Panabo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ilocos",
+        "districts": [
+          {
+            "name": "Ilocos Norte",
+            "areas": [
+              "Laoag",
+              "Batac"
+            ]
+          },
+          {
+            "name": "Pangasinan",
+            "areas": [
+              "Dagupan",
+              "Lingayen"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and appoints the Cabinet, including the secretaries of the executive departments.",
+  "executive": "President Ferdinand Romualdez Marcos Jr. leads the Cabinet. Checked 2 December 2026.",
+  "repoDescription": "Philippines citizen desk for President Marcos's Cabinet, including the Department of Health and PhilHealth, the Bureau of Internal Revenue, and the Pantawid Pamilyang Pilipino Program.",
+  "sources": [
+    "https://www.gov.ph/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_the_Philippines"
+  ],
+  "ministries": [
+    {
+      "slug": "doh",
+      "name": "Department of Health",
+      "icon": "HeartPulse",
+      "description": "The Department of Health steers public hospitals and PhilHealth, the national health-insurance programme residents show at accredited facilities.",
+      "services": [
+        {
+          "name": "PhilHealth membership check",
+          "description": "Check whether a person is a PhilHealth member and which category applies."
+        },
+        {
+          "name": "Hospital claim question",
+          "description": "Ask why a PhilHealth claim at an accredited hospital was not applied."
+        },
+        {
+          "name": "Rural-health-unit file",
+          "description": "Open a file at the rural health unit or city health office."
+        }
+      ],
+      "commonIssues": [
+        "Membership not found because the PhilHealth number was old",
+        "Claim missing the case number",
+        "File still held in another city"
+      ],
+      "documentTips": [
+        "Bring a government identity and any previous number.",
+        "Quote the hospital and the confinement dates."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a PhilHealth membership",
+          "steps": [
+            {
+              "title": "Quote the identity",
+              "body": "A nickname will not find the member."
+            },
+            {
+              "title": "Quote the case number",
+              "body": "A hospital name alone can match many claims."
+            },
+            {
+              "title": "Name the city",
+              "body": "Quezon City and Manila do not share one card."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "deped",
+      "name": "Department of Education",
+      "icon": "GraduationCap",
+      "description": "DepEd runs public basic education, school divisions and the learner records used for transfers.",
+      "services": [
+        {
+          "name": "Public-school enrolment",
+          "description": "Enrol a learner in a public school through the schools division."
+        },
+        {
+          "name": "Learner-record request",
+          "description": "Request a learner record for transfer or for work."
+        },
+        {
+          "name": "ALS enrolment",
+          "description": "Ask about Alternative Learning System enrolment in a named division."
+        }
+      ],
+      "commonIssues": [
+        "School says the barangay is outside its catchment",
+        "Record name differs from the PSA birth certificate",
+        "Centre full for the city"
+      ],
+      "documentTips": [
+        "The birth certificate and a proof of address are required.",
+        "Ask the division to follow the PSA record."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol a learner in a public school",
+          "steps": [
+            {
+              "title": "Start at the division",
+              "body": "A school cannot invent a place the division has not confirmed."
+            },
+            {
+              "title": "Match the PSA certificate",
+              "body": "Two spellings cause the transfer to stall."
+            },
+            {
+              "title": "Name the city",
+              "body": "A region name is not a class list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "dof",
+      "name": "Department of Finance",
+      "icon": "Receipt",
+      "description": "The Department of Finance steers the Bureau of Internal Revenue for taxpayer identification and filings.",
+      "services": [
+        {
+          "name": "TIN application",
+          "description": "Apply for a taxpayer identification number with the BIR."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request a clearance a contract or a visa pack has asked for."
+        },
+        {
+          "name": "Receipt reprint",
+          "description": "Ask the BIR for a copy of a payment already made."
+        }
+      ],
+      "commonIssues": [
+        "Application refused because the name does not match the identity",
+        "Clearance older than the office allows",
+        "Reprint requested without the reference"
+      ],
+      "documentTips": [
+        "The government identity and the name must agree.",
+        "Quote the TIN and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a TIN",
+          "steps": [
+            {
+              "title": "Match the identity",
+              "body": "BIR will not open a TIN on an unmatched name."
+            },
+            {
+              "title": "Quote the TIN",
+              "body": "A business name can match more than one taxpayer."
+            },
+            {
+              "title": "Give the reference",
+              "body": "A month alone can match many payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dswd",
+      "name": "Department of Social Welfare and Development",
+      "icon": "HandHeart",
+      "description": "DSWD runs the Pantawid Pamilyang Pilipino Program and other assistance that is not PhilHealth's clinical cover.",
+      "services": [
+        {
+          "name": "4Ps status",
+          "description": "Check whether a household is on the Pantawid list for a city."
+        },
+        {
+          "name": "Missed-grant complaint",
+          "description": "Report a missed Pantawid release for a named household and month."
+        },
+        {
+          "name": "Social-pension question",
+          "description": "Ask about the social pension for an older person in a municipality."
+        }
+      ],
+      "commonIssues": [
+        "Household missing after a city move",
+        "Complaint has no household ID and no month",
+        "Question sent without the identity"
+      ],
+      "documentTips": [
+        "The grantee's identity and the household ID are the keys.",
+        "Quote both."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a 4Ps household",
+          "steps": [
+            {
+              "title": "Quote the household ID",
+              "body": "A nickname will not find the grant."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Bring the identity",
+              "body": "The city social office and DSWD must see the same person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dilg",
+      "name": "Department of the Interior and Local Government",
+      "icon": "Landmark",
+      "description": "DILG supervises provinces, cities and municipalities and the local papers that must start at the barangay or the city hall.",
+      "services": [
+        {
+          "name": "Barangay clearance",
+          "description": "Request a barangay clearance other offices ask for."
+        },
+        {
+          "name": "Barangay-record update",
+          "description": "Update a barangay record after a move."
+        },
+        {
+          "name": "Local-complaint routing",
+          "description": "Ask which city office should receive a complaint about a local service."
+        }
+      ],
+      "commonIssues": [
+        "Clearance rejected as too old",
+        "Update refused without a proof of the new address",
+        "Complaint sent to DILG when the city hall holds it"
+      ],
+      "documentTips": [
+        "It should state the barangay and the date.",
+        "Bring that proof and a government identity."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a barangay clearance",
+          "steps": [
+            {
+              "title": "Use the right barangay",
+              "body": "Ermita will not clear a Sampaloc address."
+            },
+            {
+              "title": "Bring the proof",
+              "body": "The barangay will not change the book from a verbal claim."
+            },
+            {
+              "title": "Name the city",
+              "body": "DILG supervises; it does not replace the city engineer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "da",
+      "name": "Department of Agriculture",
+      "icon": "Wheat",
+      "description": "The Department of Agriculture registers farmers and runs the support programmes that sit above the local government agriculture office.",
+      "services": [
+        {
+          "name": "RSBSA listing",
+          "description": "Ask to be listed in the Registry System for Basic Sectors in Agriculture."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a listed farmer is on the current support round."
+        },
+        {
+          "name": "Animal-health paper",
+          "description": "Ask the agriculture office what paper a livestock movement needs."
+        }
+      ],
+      "commonIssues": [
+        "Listing missing the barangay",
+        "Name missing after a municipal move",
+        "Paper refused without a veterinary note"
+      ],
+      "documentTips": [
+        "Name the city or municipality and the crop.",
+        "Quote the registry number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm in the RSBSA",
+          "steps": [
+            {
+              "title": "Name the barangay",
+              "body": "A region name does not place the farm."
+            },
+            {
+              "title": "Quote the registry number",
+              "body": "A new round is not opened under a different spelling."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
